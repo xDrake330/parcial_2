@@ -1,0 +1,22 @@
+# Ignorar entornos locales
+.env*
+!.env.example
+
+# Dependencias
+node_modules/
+
+# Vite
+/dist
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor/OS
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
